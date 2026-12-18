@@ -132,7 +132,8 @@
       "ex1b_bw": true,
       "ex1b_kg": "",
       "ex2a_kg": "40",
-      "ex2a_done": true
+      "ex2a_done": true,
+      "ex2b_kg": "50"
     }
   }
 }
