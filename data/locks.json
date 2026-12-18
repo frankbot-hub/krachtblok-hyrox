@@ -2,5 +2,9 @@
   "daniel": {
     "deviceId": "70bc1a12-de38-4c50-aed3-e219f2e1bce4",
     "heartbeat": "2026-11-11T06:04:25.305Z"
+  },
+  "frank": {
+    "deviceId": "70bc1a12-de38-4c50-aed3-e219f2e1bce4",
+    "heartbeat": "2026-12-18T05:07:06.795Z"
   }
 }
