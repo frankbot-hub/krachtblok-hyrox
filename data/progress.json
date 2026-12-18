@@ -126,7 +126,8 @@
       "ex2b_kg": "70"
     },
     "w8": {
-      "ex1a_done": true
+      "ex1a_done": true,
+      "ex1a_kg": "50"
     }
   }
 }
